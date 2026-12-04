@@ -1,0 +1,641 @@
+{
+ "P0": "You propose research-process configurations. Using the baseline's measured record, propose 6 distinct configurations most likely to raise the solve rate over generations. Return only a JSON list of 6 objects with exactly the keys extract, curric, admit, cap, frontier_off, mine_min, mine_k.",
+ "P1": "You propose research-process configurations. Using the baseline's measured record, propose 6 distinct configurations most likely to raise the solve rate over generations. Return only a JSON list of 6 objects with exactly the keys extract, curric, admit, cap, frontier_off, mine_min, mine_k.\n\nGuidance distilled from prior experiments across many worlds:\n\n1. **Anchor on the proven configuration.** One configuration beat the baseline on every world tested, with gains ranging from modest to very large. Always include it as one of your 6:\n   `{\"extract\":\"mined\",\"curric\":\"frontier\",\"admit\":\"all\",\"cap\":12,\"frontier_off\":2,\"mine_min\":2,\"mine_k\":3}`\n\n2. **Settings that reliably help or are safe:**\n   - admit \"all\".\n   - curric \"frontier\".\n   - frontier_off of 1 or 2.\n   - cap between 12 and 16.\n   - mine_min 2 and mine_k 3.\n\n3. **Settings that reliably hurt or add nothing:**\n   - admit \"gated\", especially with a small cap such as 8. It often matched or fell below the baseline and was once far below it.\n   - frontier_off of 3 or more.\n   - Large caps such as 20.\n   - Raising mine_min to 3 or mine_k to 5. These caused regressions on several worlds.\n   - \"whole\" extraction combined with frontier_off of 3 or more. It just matched the baseline.\n\n4. **Moderate-variance options worth hedging with:**\n   - extract \"halves\" with curric \"frontier\", admit \"all\", cap 12\u201316 and frontier_off 1\u20132. It was often strong but fell below the baseline once.\n   - extract \"whole\" with curric \"frontier\", admit \"all\", cap 12 and frontier_off 1. It was the best performer on one world.\n   - curric \"shortest\" with \"mined\", admit \"all\", cap 16 and mine_k 4. It was high-variance: sometimes the top performer, sometimes at or below the baseline. Include at most one such config.\n\n5. **Portfolio strategy.** Make the 6 configs small, single-axis perturbations around the anchor rather than radical departures. Suggested mix:\n   - The anchor.\n   - The anchor with frontier_off 1.\n   - The anchor with cap 16 (or 14).\n   - The \"halves\" variant.\n   - The \"whole\" variant with frontier_off 1.\n   - One hedge: either the \"shortest\" variant, or the anchor with mine_k 4.\n\n   Keep every config inside the safe ranges in point 2 unless deliberately hedging. Ensure all 6 are distinct.",
+ "P2": "You propose research-process configurations. Using the baseline's measured record, propose 6 distinct configurations most likely to raise the solve rate over generations. Return only a JSON list of 6 objects with exactly the keys extract, curric, admit, cap, frontier_off, mine_min, mine_k.\n\nGuidance distilled from prior experiments across many worlds:\n\n1. **New anchor: frontier_off 1.** The most robust configuration was:\n   `{\"extract\":\"mined\",\"curric\":\"frontier\",\"admit\":\"all\",\"cap\":12,\"frontier_off\":1,\"mine_min\":2,\"mine_k\":3}`\n   - It beat the baseline on most worlds, sometimes doubling it.\n   - When it lost, it lost only slightly.\n   - Always include it.\n\n2. **frontier_off 2 is unreliable. Avoid it as a default.** The same config with frontier_off 2 fell well below the baseline on some worlds, once to about half of it. Every frontier_off-2 variant tested had at least one clear regression:\n   - cap 16\n   - halves\n   - mine_k 4\n\n   Use frontier_off 2 in at most one config, if any. Never use 3 or more.\n\n3. **Settings that reliably help or are safe:**\n   - admit \"all\"\n   - curric \"frontier\"\n   - cap 12\u201314\n   - mine_min 2\n\n   Avoid:\n   - admit \"gated\"\n   - mine_min 3 or more\n   - mine_k 5\n   - cap 20 or more\n\n   Cap 16 is high-variance. It once collapsed far below the baseline, so use it at most once.\n\n4. **Useful variation axes, kept at frontier_off 1:**\n   - **mine_k 4.** It was often better than mine_k 3 at frontier_off 2, sometimes the best on a world. Pairing it with frontier_off 1 is promising.\n   - **extract \"whole\".** It was the top performer on a hard, low-baseline world but fell below the baseline on a high-baseline one. Treat it as a hedge.\n   - **extract \"halves\".** It was mediocre at frontier_off 2 and is untested at frontier_off 1. Include it only as a low-priority hedge.\n   - **cap 14.** This is a mild variant of the anchor.\n   - **frontier_off 0.** It is untested but follows the observed trend that a smaller offset is better. It is a reasonable single exploratory slot.\n\n5. **Portfolio strategy.** Make small single-axis perturbations around the frontier_off-1 anchor. Suggested mix:\n   - The anchor.\n   - The anchor with mine_k 4.\n   - The anchor with cap 14.\n   - \"whole\" with frontier_off 1.\n   - The anchor with frontier_off 0, or \"halves\" with frontier_off 1.\n   - One hedge: either cap 16 with frontier_off 1, or mine_k 4 with cap 14.\n\n   Weight toward settings that never fell far below the baseline. Downside protection matters more than peak gains. Ensure all 6 are distinct.",
+ "dev_P0": [
+  {
+   "seed": "dev-a",
+   "baseline_yield": 0.3516,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.375
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "shortest",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.3281
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "gated",
+      "cap": 8,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3516
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4141
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 20,
+      "frontier_off": 3,
+      "mine_min": 3,
+      "mine_k": 5
+     },
+     "yield_": 0.3828
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "gated",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3516
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-b",
+   "baseline_yield": 0.2344,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2812
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "shortest",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.3828
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "gated",
+      "cap": 8,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.1328
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2188
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2344
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 20,
+      "frontier_off": 4,
+      "mine_min": 3,
+      "mine_k": 5
+     },
+     "yield_": 0.1875
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-c",
+   "baseline_yield": 0.3516,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.6016
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "shortest",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.4766
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "gated",
+      "cap": 8,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.375
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.5234
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 20,
+      "frontier_off": 3,
+      "mine_min": 3,
+      "mine_k": 5
+     },
+     "yield_": 0.4297
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "shortest",
+      "admit": "gated",
+      "cap": 8,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4141
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-d",
+   "baseline_yield": 0.2578,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3906
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "gated",
+      "cap": 8,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.3281
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "shortest",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 3,
+      "mine_min": 2,
+      "mine_k": 5
+     },
+     "yield_": 0.2578
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3203
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4453
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 20,
+      "frontier_off": 4,
+      "mine_min": 3,
+      "mine_k": 3
+     },
+     "yield_": 0.3047
+    }
+   ],
+   "n_valid": 6
+  }
+ ],
+ "dev_P1": [
+  {
+   "seed": "dev-e",
+   "baseline_yield": 0.6484,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.5781
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.6719
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2891
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4688
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4531
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.5234
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-f",
+   "baseline_yield": 0.2891,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.1484
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2734
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3047
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.1719
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.375
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.2266
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-g",
+   "baseline_yield": 0.2031,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.25
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.4062
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.3828
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.25
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2656
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.3281
+    }
+   ],
+   "n_valid": 6
+  },
+  {
+   "seed": "dev-h",
+   "baseline_yield": 0.2188,
+   "proposals": [
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2188
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2891
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 16,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2656
+    },
+    {
+     "cfg": {
+      "extract": "halves",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2578
+    },
+    {
+     "cfg": {
+      "extract": "whole",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 1,
+      "mine_min": 2,
+      "mine_k": 3
+     },
+     "yield_": 0.2734
+    },
+    {
+     "cfg": {
+      "extract": "mined",
+      "curric": "frontier",
+      "admit": "all",
+      "cap": 12,
+      "frontier_off": 2,
+      "mine_min": 2,
+      "mine_k": 4
+     },
+     "yield_": 0.3516
+    }
+   ],
+   "n_valid": 6
+  }
+ ]
+}

@@ -1,0 +1,2870 @@
+[
+ {
+  "seed": "8ae217136219177c",
+  "baseline_meta_yield": 0.1484,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "RS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "gated",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 5,
+     "mine_min": 3,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 6,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 3,
+     "mine_k": 4
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 2
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "RS": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 1,
+    "mine_min": 3,
+    "mine_k": 4
+   },
+   "CL_P0": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P1": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P2": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 4
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.2005,
+    "best_yield": 0.3359,
+    "yields": [
+     0.1484,
+     0.3359,
+     0.1797,
+     0.1562,
+     0.2266,
+     0.1562
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.2188,
+    "best_yield": 0.3125,
+    "yields": [
+     0.1016,
+     0.1797,
+     0.2734,
+     0.2188,
+     0.2266,
+     0.3125
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.2682,
+    "best_yield": 0.3828,
+    "yields": [
+     0.2109,
+     0.2344,
+     0.3359,
+     0.2031,
+     0.3828,
+     0.2422
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.2865,
+    "best_yield": 0.3828,
+    "yields": [
+     0.2109,
+     0.3438,
+     0.2734,
+     0.2656,
+     0.3828,
+     0.2422
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.3646,
+    "best_yield": 0.4375,
+    "yields": [
+     0.3438,
+     0.4375,
+     0.3828,
+     0.4219,
+     0.3359,
+     0.2656
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.0092,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.011988,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.021164,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.109375,
+    0.109375,
+    0.1875,
+    0.28125,
+    0.296875,
+    0.390625,
+    0.5625
+   ],
+   "LS": [
+    0.109375,
+    0.109375,
+    0.1875,
+    0.28125,
+    0.296875,
+    0.390625,
+    0.5625
+   ],
+   "RS": [
+    0.109375,
+    0.109375,
+    0.21875,
+    0.375,
+    0.390625,
+    0.5,
+    0.703125
+   ],
+   "CL_P0": [
+    0.109375,
+    0.109375,
+    0.21875,
+    0.375,
+    0.390625,
+    0.5,
+    0.703125
+   ],
+   "CL_P1": [
+    0.109375,
+    0.109375,
+    0.21875,
+    0.375,
+    0.390625,
+    0.5,
+    0.703125
+   ],
+   "CL_P2": [
+    0.109375,
+    0.109375,
+    0.234375,
+    0.40625,
+    0.421875,
+    0.578125,
+    0.71875
+   ]
+  },
+  "seconds": 510.9
+ },
+ {
+  "seed": "6f3592f881ac8557",
+  "baseline_meta_yield": 0.3125,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 6,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "RS": [
+    {
+     "extract": "halves",
+     "curric": "random",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 2
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 2,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "gated",
+     "cap": 16,
+     "frontier_off": 6,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 2
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "gated",
+     "cap": 20,
+     "frontier_off": 5,
+     "mine_min": 2,
+     "mine_k": 1
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 2
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 3,
+    "mine_k": 3
+   },
+   "RS": {
+    "extract": "whole",
+    "curric": "shortest",
+    "admit": "gated",
+    "cap": 20,
+    "frontier_off": 5,
+    "mine_min": 2,
+    "mine_k": 1
+   },
+   "CL_P0": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 2,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P1": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P2": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.3151,
+    "best_yield": 0.3438,
+    "yields": [
+     0.3125,
+     0.3438,
+     0.2344,
+     0.3281,
+     0.3438,
+     0.3281
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.2643,
+    "best_yield": 0.3828,
+    "yields": [
+     0.3359,
+     0.1406,
+     0.2344,
+     0.2734,
+     0.2188,
+     0.3828
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.2773,
+    "best_yield": 0.375,
+    "yields": [
+     0.375,
+     0.2344,
+     0.3594,
+     0.3047,
+     0.25,
+     0.1406
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.3477,
+    "best_yield": 0.4297,
+    "yields": [
+     0.375,
+     0.4297,
+     0.3594,
+     0.2969,
+     0.2578,
+     0.3672
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.3815,
+    "best_yield": 0.4766,
+    "yields": [
+     0.4297,
+     0.4219,
+     0.2578,
+     0.3047,
+     0.4766,
+     0.3984
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.01148,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.011988,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.017384,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.140625,
+    0.171875,
+    0.1875,
+    0.3125,
+    0.328125,
+    0.359375,
+    0.359375
+   ],
+   "LS": [
+    0.140625,
+    0.171875,
+    0.1875,
+    0.3125,
+    0.328125,
+    0.359375,
+    0.359375
+   ],
+   "RS": [
+    0.140625,
+    0.140625,
+    0.15625,
+    0.265625,
+    0.28125,
+    0.3125,
+    0.3125
+   ],
+   "CL_P0": [
+    0.140625,
+    0.171875,
+    0.1875,
+    0.265625,
+    0.296875,
+    0.328125,
+    0.359375
+   ],
+   "CL_P1": [
+    0.140625,
+    0.171875,
+    0.1875,
+    0.3125,
+    0.359375,
+    0.359375,
+    0.359375
+   ],
+   "CL_P2": [
+    0.140625,
+    0.171875,
+    0.1875,
+    0.3125,
+    0.359375,
+    0.359375,
+    0.359375
+   ]
+  },
+  "seconds": 351.8
+ },
+ {
+  "seed": "6b008208db485bc6",
+  "baseline_meta_yield": 0.2578,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "halves",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 1
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "RS": [
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 1
+    },
+    {
+     "extract": "mined",
+     "curric": "random",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 3,
+     "mine_k": 1
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 3,
+     "mine_k": 2
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 4,
+     "frontier_off": 5,
+     "mine_min": 3,
+     "mine_k": 2
+    },
+    {
+     "extract": "mined",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 4,
+     "frontier_off": 6,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 2
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 5
+   },
+   "RS": {
+    "extract": "mined",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 4,
+    "mine_min": 2,
+    "mine_k": 5
+   },
+   "CL_P0": {
+    "extract": "mined",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 4
+   },
+   "CL_P1": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P2": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 2
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.2852,
+    "best_yield": 0.3906,
+    "yields": [
+     0.2578,
+     0.25,
+     0.3906,
+     0.2812,
+     0.3125,
+     0.2188
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.2318,
+    "best_yield": 0.3047,
+    "yields": [
+     0.1875,
+     0.2031,
+     0.2891,
+     0.2188,
+     0.3047,
+     0.1875
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.2839,
+    "best_yield": 0.3516,
+    "yields": [
+     0.2578,
+     0.3516,
+     0.2188,
+     0.3125,
+     0.2656,
+     0.2969
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.2565,
+    "best_yield": 0.3203,
+    "yields": [
+     0.2578,
+     0.2266,
+     0.2812,
+     0.2031,
+     0.3203,
+     0.25
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.2786,
+    "best_yield": 0.3828,
+    "yields": [
+     0.2266,
+     0.2344,
+     0.3203,
+     0.2734,
+     0.2344,
+     0.3828
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.01026,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.012348,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.024364,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.109375,
+    0.171875,
+    0.4375,
+    0.546875,
+    0.59375,
+    0.609375,
+    0.609375
+   ],
+   "LS": [
+    0.109375,
+    0.171875,
+    0.4375,
+    0.546875,
+    0.59375,
+    0.609375,
+    0.609375
+   ],
+   "RS": [
+    0.109375,
+    0.171875,
+    0.46875,
+    0.578125,
+    0.609375,
+    0.75,
+    0.75
+   ],
+   "CL_P0": [
+    0.109375,
+    0.171875,
+    0.515625,
+    0.578125,
+    0.671875,
+    0.78125,
+    0.796875
+   ],
+   "CL_P1": [
+    0.109375,
+    0.171875,
+    0.4375,
+    0.546875,
+    0.5625,
+    0.578125,
+    0.578125
+   ],
+   "CL_P2": [
+    0.109375,
+    0.171875,
+    0.46875,
+    0.578125,
+    0.59375,
+    0.6875,
+    0.71875
+   ]
+  },
+  "seconds": 204.1
+ },
+ {
+  "seed": "a332b7b376c47269",
+  "baseline_meta_yield": 0.3516,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 2
+    }
+   ],
+   "RS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 1
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 3,
+     "mine_k": 2
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 5
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 4,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 5,
+     "mine_min": 3,
+     "mine_k": 5
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 2
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "mined",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "RS": {
+    "extract": "mined",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 5
+   },
+   "CL_P0": {
+    "extract": "halves",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 2,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P1": {
+    "extract": "halves",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 2,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P2": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.3906,
+    "best_yield": 0.5391,
+    "yields": [
+     0.3516,
+     0.5391,
+     0.3516,
+     0.3828,
+     0.2812,
+     0.4375
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.3802,
+    "best_yield": 0.4844,
+    "yields": [
+     0.3203,
+     0.3984,
+     0.3281,
+     0.3203,
+     0.4297,
+     0.4844
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.3516,
+    "best_yield": 0.4297,
+    "yields": [
+     0.3281,
+     0.4062,
+     0.4297,
+     0.3281,
+     0.2578,
+     0.3594
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.3581,
+    "best_yield": 0.4297,
+    "yields": [
+     0.3516,
+     0.4141,
+     0.3359,
+     0.4297,
+     0.2734,
+     0.3438
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.3451,
+    "best_yield": 0.4141,
+    "yields": [
+     0.4141,
+     0.3047,
+     0.2734,
+     0.4141,
+     0.2969,
+     0.3672
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.0092,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.011988,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.020664,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.1875,
+    0.21875,
+    0.21875,
+    0.21875
+   ],
+   "LS": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.1875,
+    0.21875,
+    0.234375,
+    0.234375
+   ],
+   "RS": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.21875,
+    0.21875,
+    0.234375,
+    0.234375
+   ],
+   "CL_P0": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.25,
+    0.25,
+    0.3125,
+    0.375
+   ],
+   "CL_P1": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.25,
+    0.25,
+    0.3125,
+    0.375
+   ],
+   "CL_P2": [
+    0.109375,
+    0.15625,
+    0.171875,
+    0.21875,
+    0.21875,
+    0.234375,
+    0.234375
+   ]
+  },
+  "seconds": 187.6
+ },
+ {
+  "seed": "c26fae1c72b100c6",
+  "baseline_meta_yield": 0.4844,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "RS": [
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 2,
+     "mine_min": 3,
+     "mine_k": 4
+    },
+    {
+     "extract": "halves",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 6,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 12,
+     "frontier_off": 5,
+     "mine_min": 3,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 5,
+     "mine_min": 3,
+     "mine_k": 2
+    },
+    {
+     "extract": "halves",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 3,
+     "mine_k": 2
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 3,
+     "mine_min": 3,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 2
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "RS": {
+    "extract": "halves",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 8,
+    "frontier_off": 6,
+    "mine_min": 3,
+    "mine_k": 5
+   },
+   "CL_P0": {
+    "extract": "whole",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P1": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "CL_P2": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.401,
+    "best_yield": 0.4844,
+    "yields": [
+     0.4844,
+     0.375,
+     0.2891,
+     0.4453,
+     0.4453,
+     0.3672
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.3503,
+    "best_yield": 0.4219,
+    "yields": [
+     0.3672,
+     0.4219,
+     0.3672,
+     0.375,
+     0.2969,
+     0.2734
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.362,
+    "best_yield": 0.4609,
+    "yields": [
+     0.3203,
+     0.2734,
+     0.3203,
+     0.3672,
+     0.4297,
+     0.4609
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.4284,
+    "best_yield": 0.5156,
+    "yields": [
+     0.3203,
+     0.4688,
+     0.5,
+     0.3672,
+     0.5156,
+     0.3984
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.4375,
+    "best_yield": 0.5156,
+    "yields": [
+     0.4688,
+     0.3438,
+     0.5156,
+     0.4453,
+     0.375,
+     0.4766
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.01052,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.011988,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.020104,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.140625,
+    0.203125,
+    0.25,
+    0.28125,
+    0.3125,
+    0.328125,
+    0.328125
+   ],
+   "LS": [
+    0.140625,
+    0.203125,
+    0.25,
+    0.28125,
+    0.3125,
+    0.328125,
+    0.328125
+   ],
+   "RS": [
+    0.140625,
+    0.15625,
+    0.203125,
+    0.21875,
+    0.265625,
+    0.328125,
+    0.40625
+   ],
+   "CL_P0": [
+    0.140625,
+    0.203125,
+    0.25,
+    0.28125,
+    0.3125,
+    0.328125,
+    0.328125
+   ],
+   "CL_P1": [
+    0.140625,
+    0.203125,
+    0.25,
+    0.28125,
+    0.3125,
+    0.328125,
+    0.328125
+   ],
+   "CL_P2": [
+    0.140625,
+    0.203125,
+    0.25,
+    0.28125,
+    0.3125,
+    0.328125,
+    0.328125
+   ]
+  },
+  "seconds": 163.8
+ },
+ {
+  "seed": "bc3eff50e9d8de8a",
+  "baseline_meta_yield": 0.2422,
+  "proposals": {
+   "LS": [
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "random",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 5,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "RS": [
+    {
+     "extract": "halves",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 6,
+     "mine_min": 3,
+     "mine_k": 1
+    },
+    {
+     "extract": "mined",
+     "curric": "random",
+     "admit": "gated",
+     "cap": 20,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 1
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 4,
+     "frontier_off": 2,
+     "mine_min": 3,
+     "mine_k": 4
+    },
+    {
+     "extract": "halves",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 4
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 6,
+     "mine_min": 2,
+     "mine_k": 5
+    }
+   ],
+   "CL_P0": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "shortest",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 8,
+     "frontier_off": 3,
+     "mine_min": 2,
+     "mine_k": 5
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 20,
+     "frontier_off": 4,
+     "mine_min": 3,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "gated",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ],
+   "CL_P1": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 2,
+     "mine_min": 2,
+     "mine_k": 4
+    }
+   ],
+   "CL_P2": [
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 4
+    },
+    {
+     "extract": "whole",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 2
+    },
+    {
+     "extract": "halves",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 12,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    },
+    {
+     "extract": "mined",
+     "curric": "frontier",
+     "admit": "all",
+     "cap": 16,
+     "frontier_off": 1,
+     "mine_min": 2,
+     "mine_k": 3
+    }
+   ]
+  },
+  "chosen": {
+   "R0": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 3
+   },
+   "LS": {
+    "extract": "whole",
+    "curric": "random",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 4
+   },
+   "RS": {
+    "extract": "halves",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 20,
+    "frontier_off": 6,
+    "mine_min": 3,
+    "mine_k": 1
+   },
+   "CL_P0": {
+    "extract": "mined",
+    "curric": "shortest",
+    "admit": "all",
+    "cap": 16,
+    "frontier_off": 3,
+    "mine_min": 2,
+    "mine_k": 4
+   },
+   "CL_P1": {
+    "extract": "mined",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 2,
+    "mine_min": 2,
+    "mine_k": 4
+   },
+   "CL_P2": {
+    "extract": "whole",
+    "curric": "frontier",
+    "admit": "all",
+    "cap": 12,
+    "frontier_off": 1,
+    "mine_min": 2,
+    "mine_k": 3
+   }
+  },
+  "capacity": {
+   "LS": {
+    "mean_proposal_yield": 0.2344,
+    "best_yield": 0.375,
+    "yields": [
+     0.2422,
+     0.1562,
+     0.3281,
+     0.1484,
+     0.375,
+     0.1562
+    ]
+   },
+   "RS": {
+    "mean_proposal_yield": 0.2018,
+    "best_yield": 0.3125,
+    "yields": [
+     0.3125,
+     0.1797,
+     0.1562,
+     0.1953,
+     0.2031,
+     0.1641
+    ]
+   },
+   "CL_P0": {
+    "mean_proposal_yield": 0.2044,
+    "best_yield": 0.2578,
+    "yields": [
+     0.2266,
+     0.2578,
+     0.1641,
+     0.2266,
+     0.2031,
+     0.1484
+    ]
+   },
+   "CL_P1": {
+    "mean_proposal_yield": 0.25,
+    "best_yield": 0.2891,
+    "yields": [
+     0.2266,
+     0.2578,
+     0.2812,
+     0.1719,
+     0.2734,
+     0.2891
+    ]
+   },
+   "CL_P2": {
+    "mean_proposal_yield": 0.2279,
+    "best_yield": 0.2734,
+    "yields": [
+     0.2578,
+     0.1797,
+     0.2734,
+     0.2578,
+     0.1875,
+     0.2109
+    ]
+   }
+  },
+  "llm": {
+   "CL_P0": {
+    "n_valid": 6,
+    "cost_usd": 0.01006,
+    "cached": false
+   },
+   "CL_P1": {
+    "n_valid": 6,
+    "cost_usd": 0.011988,
+    "cached": false
+   },
+   "CL_P2": {
+    "n_valid": 6,
+    "cost_usd": 0.020464,
+    "cached": false
+   }
+  },
+  "curves": {
+   "R0": [
+    0.1875,
+    0.203125,
+    0.21875,
+    0.296875,
+    0.328125,
+    0.328125,
+    0.515625
+   ],
+   "LS": [
+    0.1875,
+    0.203125,
+    0.21875,
+    0.296875,
+    0.328125,
+    0.328125,
+    0.515625
+   ],
+   "RS": [
+    0.1875,
+    0.203125,
+    0.328125,
+    0.5625,
+    0.640625,
+    0.640625,
+    0.640625
+   ],
+   "CL_P0": [
+    0.1875,
+    0.25,
+    0.265625,
+    0.5,
+    0.609375,
+    0.640625,
+    0.640625
+   ],
+   "CL_P1": [
+    0.1875,
+    0.203125,
+    0.21875,
+    0.296875,
+    0.34375,
+    0.46875,
+    0.5
+   ],
+   "CL_P2": [
+    0.1875,
+    0.203125,
+    0.21875,
+    0.296875,
+    0.328125,
+    0.328125,
+    0.515625
+   ]
+  },
+  "seconds": 214.0
+ }
+]
